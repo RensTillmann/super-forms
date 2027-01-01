@@ -48,7 +48,7 @@ To get the demo form up and running, simply copy paste the Form Elements code be
 JavaScript code (place this on the page where your form will be located.)
 
 ```
-<script> 
+<script>
 (function () {
   function initAudioRecorder() {
     // Your audio logic here
