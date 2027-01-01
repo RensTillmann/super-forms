@@ -15,5 +15,3 @@ From WordPress, **Super Forms > Licenses** opens a shortcut to the same dashboar
 {% hint style="warning" %}
 In order to view your Invoices you will have to login with your Super Forms account first!
 {% endhint %}
-
-<figure><img src="../../.gitbook/assets/super-forms-billing-invoices.png" alt="Your latest invoices"><figcaption><p>Your latest invoices</p></figcaption></figure>

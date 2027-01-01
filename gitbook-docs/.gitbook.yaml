@@ -1,0 +1,8 @@
+redirects:
+  elements/form-elements/keywords: elements/form-elements/keyword-field.md
+  features/integrations/woocommerce-instant-order-in-progress: features/integrations/woocommerce-checkout/README.md
+  features/advanced/analytics-tracking: developers/code-examples/track-form-submissions-with-gtm-google-tag-manager.md
+  developers/code-examples/toolset-plugin-update-comma-separated-string-to-array-for-meta-data-saved-via-front-end-posting: developers/code-examples/README.md
+  developers/code-examples/delete-uploaded-files-after-email-has-been-send: elements/form-elements/file-upload.md
+  developers/code-examples/define-fake-cronjob-to-clear-old-client-data-if-cronjob-is-disabled-on-your-server: developers/code-examples/README.md
+  developers/code-examples/variable-product-checkout-based-on-variation-sku: features/integrations/woocommerce-checkout/variable-product-checkout-variations.md

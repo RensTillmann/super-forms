@@ -53,7 +53,6 @@
   * [Dropdown](elements/form-elements/dropdown.md)
   * [Text field](elements/form-elements/text-field.md)
   * [Autosuggest](elements/form-elements/autosuggest.md)
-  * [Keywords](elements/form-elements/keywords.md)
   * [Radio button](elements/form-elements/radio-button.md)
   * [Checkbox](elements/form-elements/checkbox.md)
   * [Keyword Field](elements/form-elements/keyword-field.md)
@@ -94,7 +93,6 @@
   * [Conditional Logic](features/advanced/conditional-logic.md)
   * [Tags system](features/advanced/tags-system.md)
   * [Address lookup/auto complete](features/advanced/address-lookup-auto-complete.md)
-  * [Analytics Tracking](features/advanced/analytics-tracking.md)
   * [Conversion Tracking](features/advanced/conversion-tracking.md)
   * [Distance & Duration Calculation](features/advanced/distance-and-duration-calculation.md)
   * [If statements](features/advanced/if-statements.md)
@@ -117,7 +115,6 @@
   * [Mailster](features/integrations/mailster.md)
   * [Zapier](features/integrations/zapier.md)
   * [Stripe (BETA)](features/integrations/stripe-beta.md)
-  * [WooCommerce Instant Order (in progress)](features/integrations/woocommerce-instant-order-in-progress.md)
 
 ## Tutorials
 
@@ -153,12 +150,9 @@
   * [Send submitted form data to another site](developers/code-examples/send-submitted-form-data-to-another-site.md)
   * [Exclude empty fields from emails](developers/code-examples/exclude-empty-fields-from-emails.md)
   * [Execute custom JS when a column becomes conditionally visible](developers/code-examples/execute-custom-js-when-a-column-becomes-conditionally-visible.md)
-  * [Toolset Plugin: Update comma separated string to Array for meta data saved via Front-end Posting](developers/code-examples/toolset-plugin-update-comma-separated-string-to-array-for-meta-data-saved-via-front-end-posting.md)
   * [Toolset Plugin: Update file ID to file URL for meta data saved via Front-end Posting](developers/code-examples/toolset-plugin-update-file-id-to-file-url-for-meta-data-saved-via-front-end-posting.md)
-  * [Delete uploaded files after email has been send](developers/code-examples/delete-uploaded-files-after-email-has-been-send.md)
   * [Increase Cookie lifetime for client data such as \[Form Progression\]](developers/code-examples/increase-cookie-lifetime-for-client-data-such-as-form-progression.md)
   * [Altering cookie secure and httponly parameters](developers/code-examples/altering-cookie-secure-and-httponly-parameters.md)
-  * [Define fake cronjob to clear old client data if cronjob is disabled on your server](developers/code-examples/define-fake-cronjob-to-clear-old-client-data-if-cronjob-is-disabled-on-your-server.md)
   * [Define page language attribute based on page ID or URL](developers/code-examples/define-page-language-attribute-based-on-page-id-or-url.md)
   * [Define custom headers when doing a POST request](developers/code-examples/define-custom-headers-when-doing-a-post-request.md)
   * [Change checkbox/radio layout to vertical on mobile devices](developers/code-examples/change-checkbox-radio-layout-to-vertical-on-mobile-devices.md)
@@ -170,7 +164,6 @@
   * [Altering the attachments for E-mails via PHP code for WordPress](developers/code-examples/altering-the-attachments-for-e-mails-via-php-code-for-wordpress.md)
   * [Generate dynamic columns with dates based on user selected date from Datepicker element](developers/code-examples/generate-dynamic-columns-with-dates-based-on-user-selected-date-from-datepicker-element.md)
   * [Hide \`eye\` icon from Listings row based on user role](developers/code-examples/hide-eye-icon-from-listings-row-based-on-user-role.md)
-  * [Variable product checkout based on variation SKU](developers/code-examples/variable-product-checkout-based-on-variation-sku.md)
 * [Data storage](developers/data-storage.md)
 * [BETA version](developers/beta-version.md)
 

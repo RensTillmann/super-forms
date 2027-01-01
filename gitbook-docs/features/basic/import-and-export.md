@@ -6,6 +6,10 @@ description: >-
 
 # Import & Export
 
+{% hint style="danger" %}
+**Keep exports private.** The settings code and the export files can contain passwords and keys, such as the SMTP password and API keys. Don't post them in public, and remove the passwords and keys before sending an export to someone else.
+{% endhint %}
+
 ## Forms
 
 There are 2 ways to export Forms
@@ -72,7 +76,7 @@ Here you will see a code named "**Export Settings**".
 
 Now simply copy (_CTRL+C_ ) this code and navigate to the same location on **website 2** and paste (_CTRL+V_ ) it in the "**Import Settings**" section.
 
-Click on the `Import Settings` button to override the current settings with the one you just pasted.
+Click on the `Import Settings` button. This replaces all current settings on **website 2**, so copy its own settings to a safe place first.
 
 Super Forms will now save the settings and you will now have the same global settings that you have on **website 1**.
 

@@ -49,14 +49,4 @@ function _super_trim_values($data, $atts){
     }
     return $data;
 }
-
-add_filter('super_before_sending_email_data_filter', '_super_trim_all_values', 10, 2);
-function _super_trim_all_values($data, $atts){
-    foreach($data as $k => $v){
-        if(isset($data[$k]['value'])) {
-            $data[$k]['value'] = trim($data[$k]['value']);
-        }
-    }
-    return $data;
-}
 ```
