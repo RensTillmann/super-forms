@@ -119,6 +119,8 @@ This beta release delivers the same security fixes as the stable 6.3.317 and 6.3
 
 This beta release delivers the same CVE-2026-14894 hardening as the stable 6.3.314 release. See the [6.3.314 release notes](https://github.com/RensTillmann/super-forms/releases/tag/v6.3.314) for details.
 
+**2025:** Development focused on the next-generation form builder (no stable or beta releases).
+
 ### Apr 24, 2024 - Version 6.4.003-beta
 
 * **Added:** New \[Stripe] tab to configure Stripe checkout, allowing for one time payments and recurring payments.
