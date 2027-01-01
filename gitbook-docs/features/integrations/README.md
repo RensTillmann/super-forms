@@ -35,7 +35,3 @@ description: Extend your form functionality with third party integrations and to
 {% content-ref url="stripe-beta.md" %}
 [stripe-beta.md](stripe-beta.md)
 {% endcontent-ref %}
-
-{% content-ref url="woocommerce-instant-order-in-progress.md" %}
-[woocommerce-instant-order-in-progress.md](woocommerce-instant-order-in-progress.md)
-{% endcontent-ref %}

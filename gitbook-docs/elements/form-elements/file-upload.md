@@ -45,3 +45,7 @@ If you want the user to only be able to upload specific file extension(s) then y
 ### Limit the file size
 
 <div align="left"><figure><img src="../../.gitbook/assets/image (27).png" alt="Define maximum file upload size"><figcaption><p>Setting a maximum file upload size.</p></figcaption></figure></div>
+
+### Delete the files after sending the form
+
+To send uploaded files by email without keeping them on the server, go to **Super Forms > Settings > File Upload Settings** and enable **Delete files from server after the form was submitted**.

@@ -15,20 +15,21 @@ When using **Super Forms** on WordPress, you may occasionally encounter issues w
 
 This guide walks you through all the major causes and step-by-step fixes.
 
-### 1. Verify & Regenerate Your API Keys
+### 1. Check Your API Keys
 
 Many reCaptcha errors stem from invalid or misconfigured API keys.
 
 1. **Locate Your Keys**
    * In WordPress admin, go to **Super Forms → Settings** and search for **“captcha”**, _or_
    * go to **Super Forms → Settings** **→ Form Settings** and scroll to reCaptcha API settings
-2. **Regenerate Keys**
+2. **Make new keys, only if the current ones are wrong**
    * Visit the [Google reCaptcha admin console](https://www.google.com/recaptcha/admin).
-   * Delete the existing key pair for your site.
+   * Leave the existing keys in place for now. Other forms or websites may still use them.
    * Create a **new** v2 (Checkbox) or v3 key, ensuring you enter your site’s exact domain(s) under **Allowed domains**.
 3. **Update in Super Forms**
    * Copy the **Site Key** and **Secret Key** into Super Forms’ settings fields.
    * **Save** and **clear** any caches (see § 4).
+   * Delete the old keys only after the form works and nothing else uses them.
 
 {% hint style="warning" %}
 **Note:** If you switch from v3 to v2, you must generate a fresh v2 key pair—v2 and v3 keys are not interchangeable.

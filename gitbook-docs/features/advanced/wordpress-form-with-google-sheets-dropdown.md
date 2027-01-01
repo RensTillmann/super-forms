@@ -52,6 +52,10 @@ Choose **JSON** as the key type and click **CREATE** as shown below.
 
 A `.json` file should now be downloaded. Open the file and copy the contents to your clipboard. Navigate to your form and add or edit your [Dropdown element](../../elements/form-elements/dropdown.md). Set the **Retrieve method** to **Google sheets** and paste the contents of the json file under **Google API credentials.json**.
 
+{% hint style="danger" %}
+**Keep this file private.** It contains a private key that gives access to every sheet shared with the service account. If the key ever becomes public, delete it in Google Cloud and create a new one.
+{% endhint %}
+
 Change the **Range** if needed, but by default this will be `Sheet1` which will read all the rows from Sheet1.
 
 The last step is to [create a Google Sheet](https://docs.google.com/spreadsheets) (if you haven't already). A sheet can be set to public or private. If you choose for a private sheet, you will require to add (share) the sheet with the service account created so that it has permissions to view the contents. To do this click the "Share" button or go to File > Share. Here you can paste the service account address:

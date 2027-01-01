@@ -36,25 +36,22 @@ function _super_update_user_meta_data_after_login($x){
 
 ### Method 2
 
-{% hint style="warning" %}
-This method also works for any Super Forms version
+{% hint style="info" %}
+This method works in both 6.3 and 6.4.
 {% endhint %}
 
-The second option is to use a WordPress core hook. In this example you will have to do a couple of more steps in order to get the desired result. And you have to take not that this will not be executed if the user tries to login while they where already logged in. That's why it's recommended to use the build in Super Forms hook instead. When using the below code, make sure to replace both the `my_form_field_name` and `my_custom_user_meta_key` in the code below accordingly so that they match your form field name and the meta key that requires updating.
+This method uses the WordPress action `wp_login`. It only runs when someone logs in with a Super Forms login form, so not when the visitor was already logged in. Replace `my_form_field_name` with the field name and `my_custom_user_meta_key` with the user meta key to update.
 
 ```php
-add_action('set_current_user', '_super_set_current_user', 10);
-function _super_set_current_user(){
-    $user_id = get_current_user_id();
-    if($user_id==0) return;
-    if(empty($_POST['data'])) return;
-    $data = array();
-    $data = wp_unslash($_POST['data']);
-    $data = json_decode($data, true);
-    $data = wp_slash($data);
-    if(empty($data['my_form_field_name'])) return;
-    $onesignal_push_id = $data['my_form_field_name']['value'];
-    // Update user meta
-    update_user_meta($user_id, 'my_custom_user_meta_key', $onesignal_push_id);
+add_action('wp_login', '_super_update_user_meta_on_login', 10, 2);
+function _super_update_user_meta_on_login($user_login, $user){
+    // Only for a login with a Super Forms form
+    if(!isset($_POST['action']) || $_POST['action']!=='super_submit_form') return;
+    if(empty($_POST['data']) || !is_string($_POST['data'])) return;
+    $data = json_decode(wp_unslash($_POST['data']), true);
+    if(!is_array($data) || empty($data['my_form_field_name']['value'])) return;
+    if(!is_string($data['my_form_field_name']['value'])) return;
+    $metaValue = trim(sanitize_text_field($data['my_form_field_name']['value']));
+    update_user_meta($user->ID, 'my_custom_user_meta_key', $metaValue);
 }
 ```
