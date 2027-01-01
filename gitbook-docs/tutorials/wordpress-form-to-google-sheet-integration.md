@@ -51,11 +51,11 @@ The below guide will help you integrate Super Forms with Google Sheets using Zap
    * As the Trigger search for "Super Forms".
    * Set the "Trigger event" to "New Form Submission (triggers when the form is submitted).
 3. **Setting up Google Sheets connection:**
-   * If you haven't already, create a new Google Sheet to be used for this Zap (or skip this step if you already have one)
+   * If you haven't already, create a new Google Sheet to be used for this Zap (or skip this step if you already have one). Put the column names in row 1.
    * In Zapier dashboard, as the "Action" choose "Google Sheets".
-   * Now set the "Action event" to "Update Spreadsheet Row".
+   * Now set the "Action event" to "Create Spreadsheet Row". This adds a new row for every submission.
    * Now connect your Google Account with Zapier.
-   * Choose your "Spreadsheet" and desired "Worksheet" and the "Row ID" to add the new data to, this typically should be the last Row in the spreadsheet
+   * Choose your "Spreadsheet" and desired "Worksheet".
 4. **Mapping form fields with Google Sheet document:**
    * Now map your form fields with the ones in the Google sheet, you can do so by clicking the "+" icon next to each column.
    * If you are asked to "Complete this step", click the button and copy the Webhook URL. You will need to paste this on your form by editing it and navigating to "Form Settings > Zapier".

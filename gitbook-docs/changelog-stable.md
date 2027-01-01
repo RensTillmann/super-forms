@@ -117,6 +117,8 @@ Super Forms 6.3.324 (LTS). This update applies to the 6.3.x stable channel.
 
 * **Improved:** Compatibility with WordPress 7.0
 
+**2025:** Development focused on the next-generation form builder (no stable or beta releases).
+
 ### Jul 14, 2022 - Version 6.3.312
 
 * **Added:** Missing country `Kosovo` for the `Countries (ISO2)` and `Countries (FULL)` elements
